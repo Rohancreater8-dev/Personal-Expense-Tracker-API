@@ -1,4 +1,5 @@
-## Personal Expense Tracker API
+
+# Personal Expense Tracker API
 
 A RESTful API built with Python and FastAPI to manage personal expenses.
 
@@ -23,26 +24,35 @@ A RESTful API built with Python and FastAPI to manage personal expenses.
 
 ## Installation
 
-# Clone the repository:
+Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+```bash
+git clone https://github.com/Rohancreater8-dev/Personal-Expense-Tracker-API.git
 cd Personal-Expense-Tracker-API
+```
 
-# Create and activate a virtual environment:
+Create and activate a virtual environment:
 
+```bash
 python -m venv venv
 source venv/bin/activate
+```
 
-# Install dependencies:
+Install dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
-# Run the Application
+## Run the Application
 
+```bash
 uvicorn main:app --reload
+```
 
-# API Documentation
+## API Documentation
 
 Once the server is running, open:
 
 http://127.0.0.1:8000/docs
+
